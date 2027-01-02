@@ -21,6 +21,10 @@ This matters because using fewer sensors saves battery. The gyroscope is worth u
 
 We use the public **MotionSense** dataset: 24 people, an iPhone in the front trouser pocket, 50 readings per second. We use only the walking, sitting and standing recordings.
 
+## Dataset source
+
+[MotionSense on GitHub](https://github.com/mmalekzadeh/motion-sense)
+
 ## What we do
 
 1. **Explore:** record the three activities on our own phones and plot both sensors.
@@ -32,8 +36,19 @@ We use the public **MotionSense** dataset: 24 people, an iPhone in the front tro
 7. **Compare:** Model A (accelerometer only) against Model B (accelerometer + gyroscope), using the same windows and test people.
 8. **Try it on ourselves:** run both models on our phone recordings and explain the mistakes.
 
+## Current status (2 January 2027)
 
+**Done**
+- Studied the task brief and created the repository
+- Explored the MotionSense dataset and identified the data we need
+- Collected one set of our own recordings (walking, sitting, standing; both sensors at 50 readings per second)
+
+**In progress**
+- Training Model A (accelerometer) and Model B (accelerometer + gyroscope) on MotionSense
+
+**Next**
+- Evaluate both models on the held-out people and on our own recordings
+- If time permits: Model C (gyroscope only), then other models such as gradient boosting
 
 ## Privacy
-
 Personal phone recordings are shared only within the group, are never uploaded to this repository, and are deleted after the review.
